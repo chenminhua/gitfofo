@@ -1,3 +1,5 @@
+
+
 ## why gitfofo
 
 gitfofo is a cmdline tool utilized github api which can help you to explore your tech boundaries, find more interest people in github.
@@ -22,7 +24,7 @@ Usage of ./gitfofo:
 
 - entry is the entry point user. if omitted, gitfofo will start from you.
 - threshold default 5, you can set it higher if you want less output(and person more likely you will be interested in)
-- token is your github personal token。if you don't want to pass it everytime, you can set it as an environment variable.
+- token is your github personal token, which is read from the git_token environment variable.
 
 ```
 export git_token=xxxxxxx
